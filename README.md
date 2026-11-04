@@ -1,7 +1,7 @@
 # Proyecto-bitnova
 
 
-
+enlace de trello https://trello.com/invite/b/6ad86c0e12a68ca4f878260c/ATTIad281d24c17a40f9871e51417ebb3b4a2AA967FD/trello-equipo
 ## 01-organizacion
 Integrantes:Sergio Sevilla: Líder 
             Miguel Ángel: Diseñador
