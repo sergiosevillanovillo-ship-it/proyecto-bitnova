@@ -10,14 +10,13 @@ Integrantes:Sergio Sevilla: Líder
 Trello y planificación.
 
 ## 02-descripcion-proyecto
-Descripción de la empresa o proyecto.
-
+La empresa se dedicará a hacer planos, por ejemplo de redes y aplicaciones web.
 ## 03-estudio-mercado
-Público objetivo, mercado local, demanda,
-competencia y oportunidades.
+Nuestro servicio irá dirigido a empresas, que no quieran contratar trabajadores para crear planos.
 
 ## 04-requisitos
-Requisitos y necesidades del proyecto.
+-Equipos electrónicos
+-Programas
 
 ## 05-infraestructura
 Equipos, sistemas operativos, red, IP,
