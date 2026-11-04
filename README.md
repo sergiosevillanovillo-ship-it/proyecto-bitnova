@@ -23,18 +23,13 @@ Equipos, sistemas operativos, red, IP,
 dispositivos y seguridad.
 
 ## 06-base-datos
-Diseño de la base de datos.
+Lo hemos hecho con toda la informacion necesaria y con un buen diseño llamativo
 
 ## 07-documentacion
-Documentación y versiones finales.
+Hemos hecha varias versiones actualizando nuestros datos tanto en git hub como en trello.
 
 ## 08-presentacion
 Diapositivas y materiales de exposición.
 
 ## recursos
 Imágenes, diagramas, gráficos y otros archivos.
-"""
-
-(carpeta / "README.md").write_text(readme, encoding="utf-8")
-
-print("Proyecto creado correctamente")
