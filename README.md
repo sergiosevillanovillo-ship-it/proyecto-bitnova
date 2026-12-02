@@ -30,6 +30,7 @@ Hemos hecha varias versiones actualizando nuestros datos tanto en git hub como e
 
 ## 08-presentacion
 Diapositivas y materiales de exposición.
+https://canva.link/1r9qw8d6xgxzzkc
 
 ## recursos
 Imágenes, diagramas, gráficos y otros archivos.
